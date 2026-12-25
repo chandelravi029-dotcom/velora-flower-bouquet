@@ -39,7 +39,7 @@ Velora is a **drag-and-drop bouquet builder** I made because fixed, ready-made b
 
 ## 🚀 Live demo
 
-**[▶ Try Velora live](https://velora-flower-bouquet.vercel.app)** — no sign-up, just start building.
+**[▶ Try Velora live](https://velora-flower-bouquet-virid.vercel.app/)** — no sign-up, just start building.
 
 ## 💻 Run it locally
 
